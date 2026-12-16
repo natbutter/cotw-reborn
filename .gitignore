@@ -1,0 +1,19 @@
+# Dependencies & build output (root index.html is the published single-file build)
+node_modules/
+dist/
+coverage/
+
+# OS & editor junk
+.DS_Store
+*.log
+.env
+.env.*
+
+# Python bytecode & local offline art/scratch directories
+__pycache__/
+*.py[cod]
+scripts/.blender_renders/
+scripts/.blender_title_renders/
+scripts/.scratch/
+scripts/.style_refs/
+scripts/art_sheets/
